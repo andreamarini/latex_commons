@@ -8,7 +8,7 @@ ifeq ($(VERB),1)
 endif
 #=========================================================
 OPTS  :=  $(INT) $(SIL) 
-BASE  := /home/marini/Papers_and_Results
+BASE  := /home/marini/Papers
 DROP  := " "
 BIB   := paper.bib
 PAPER := paper.tex
